@@ -1,4 +1,4 @@
-# Data for "Multi-Agent Learning of Reactive IPD Strategies"
+# Data for "Multi-Agent Learning of Reactive Strategies in Iterated Games"
 
 Every data file is produced by a script in `scripts/generate/` from the repository
 [github.com/james-wolfe/reactive-learning](https://github.com/james-wolfe/reactive-learning); there is no external or
@@ -34,6 +34,7 @@ the Makefile enforces this order. The long run needs a C compiler.
 
 ## License and citation
 
-The data are released under CC BY 4.0. If you use them, please cite J. Wolfe and
-J. B. Plotkin, *Multi-Agent Learning of Reactive IPD Strategies* (in preparation), and
+The data are released under CC BY 4.0. If you use them, please cite J. P. Wolfe and
+J. B. Plotkin, *Multi-Agent Learning of Reactive Strategies in Iterated Games*,
+[arXiv:2610.15054](https://arxiv.org/abs/2610.15054) (2026), and
 this dataset ([doi:10.5281/zenodo.23044556](https://doi.org/10.5281/zenodo.23044556)).

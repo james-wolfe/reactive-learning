@@ -1,4 +1,4 @@
-# Data, figures and numerical checks for "Multi-Agent Learning of Reactive IPD Strategies".
+# Data, figures and numerical checks for "Multi-Agent Learning of Reactive Strategies in Iterated Games".
 # `make help` lists the targets.
 #
 # A data file is generated only when it is missing. Data-on-data prerequisites are order-only

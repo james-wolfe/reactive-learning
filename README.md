@@ -1,7 +1,11 @@
-# Multi-Agent Learning of Reactive IPD Strategies
+# Multi-Agent Learning of Reactive Strategies in Iterated Games
 
-Code for J. Wolfe and J. B. Plotkin, *Multi-Agent Learning of Reactive IPD Strategies*
-(in preparation): every simulation, figure and numerical check in the paper.
+[![arXiv](https://img.shields.io/badge/arXiv-2610.15054-b31b1b.svg)](https://arxiv.org/abs/2610.15054)
+[![Data](https://img.shields.io/badge/data-10.5281%2Fzenodo.23044556-blue.svg)](https://doi.org/10.5281/zenodo.23044556)
+
+Code for J. P. Wolfe and J. B. Plotkin, *Multi-Agent Learning of Reactive Strategies in Iterated
+Games*, [arXiv:2610.15054](https://arxiv.org/abs/2610.15054) (2026): every simulation, figure and
+numerical check in the paper.
 
 ## Setup
 
@@ -78,5 +82,22 @@ hardware and software. Across machines, results can differ slightly.
 
 ## Citation
 
-J. Wolfe and J. B. Plotkin, *Multi-Agent Learning of Reactive IPD Strategies*
-(in preparation). Code: MIT license. Data: CC BY 4.0.
+If you use this code or data, please cite the paper:
+
+J. P. Wolfe and J. B. Plotkin, *Multi-Agent Learning of Reactive Strategies in Iterated Games*,
+arXiv:2610.15054 (2026), [doi:10.48550/arXiv.2610.15054](https://doi.org/10.48550/arXiv.2610.15054).
+
+```bibtex
+@misc{wolfe2026reactive,
+  title         = {Multi-Agent Learning of Reactive Strategies in Iterated Games},
+  author        = {Wolfe, James P. and Plotkin, Joshua B.},
+  year          = {2026},
+  eprint        = {2610.15054},
+  archivePrefix = {arXiv},
+  primaryClass  = {physics.soc-ph},
+  doi           = {10.48550/arXiv.2610.15054},
+  url           = {https://arxiv.org/abs/2610.15054}
+}
+```
+
+Code: MIT license. Data: CC BY 4.0.

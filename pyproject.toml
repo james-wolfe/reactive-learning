@@ -6,7 +6,7 @@ build-backend = "hatchling.build"
 name = "reactive-learning"
 version = "0.1.0"
 license = "MIT"
-description = "Simulations, figures and numerical checks for 'Multi-Agent Learning of Reactive IPD Strategies'"
+description = "Simulations, figures and numerical checks for 'Multi-Agent Learning of Reactive Strategies in Iterated Games' (arXiv:2610.15054)"
 readme = "README.md"
 requires-python = ">=3.12,<3.13"
 dependencies = [
